@@ -86,24 +86,6 @@
       "frames": 1
     },
     {
-      "path": "assets/media/photos/project-overview-poster.webp",
-      "bytes": 456422,
-      "sha256": "78031c05eb01d8eb75812f94300a114941d20ae9339a38936dff3039caee6cde",
-      "kind": "webp",
-      "width": 2400,
-      "height": 1800,
-      "frames": 1
-    },
-    {
-      "path": "assets/media/photos/team-dual-arm-integration-full.webp",
-      "bytes": 274760,
-      "sha256": "8c7b7e0e891e78cd9e88c41e2c6f3589df10b98cb041af64cdca42b8fdd43eeb",
-      "kind": "webp",
-      "width": 1500,
-      "height": 2000,
-      "frames": 1
-    },
-    {
       "path": "assets/media/posters/dashboard-xrd-pipeline.webp",
       "bytes": 80764,
       "sha256": "9990912456a13f8018a79d48ccdfeb27a0a5fd397219e4602f7c981a801f8af7",

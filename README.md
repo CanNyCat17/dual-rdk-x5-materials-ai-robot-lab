@@ -131,7 +131,7 @@ python -B examples/offline_demo/run_demo.py
 
 ## 最新实机图库
 
-[打开完整项目实物与演示画廊 →](docs/gallery.md)。画廊逐项记录时间码、来源哈希和真实性边界；主展示全部使用 2026-08-13 指定的最新 6 张照片与 3 段视频。
+[打开完整项目实物与演示画廊 →](docs/gallery.md)。画廊逐项记录时间码、来源哈希和真实性边界；主展示全部使用 2026-08-13 指定的最新 4 张照片与 3 段视频。
 
 | 移动实验助理三分之四视角 | 双机械臂工作站 |
 | --- | --- |
@@ -141,9 +141,6 @@ python -B examples/offline_demo/run_demo.py
 | --- | --- |
 | ![移动实验助理正面](assets/media/photos/embodied-platform-front-full.webp) | ![移动实验助理传感器平台](assets/media/photos/embodied-platform-sensor-deck-full.webp) |
 
-| 项目原始海报（二维码保留） | 双臂联调现场合影 |
-| --- | --- |
-| ![包含原始二维码的完整项目海报](assets/media/photos/project-overview-poster.webp) | ![包含现场成员的双机械臂联调合影](assets/media/photos/team-dual-arm-integration-full.webp) |
 
 演示媒体必须标明 `live`、`shadow`、`replay` 或 `sim-only`；照片和视频只证明相应时间点、相应工装与相应边界内发生的内容。
 
