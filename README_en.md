@@ -124,7 +124,7 @@ The release passed the publication audit, repository-local link check, award sin
 
 ## Latest physical-system gallery
 
-[Open the complete physical-system and demo gallery →](docs/gallery.md). Its captions preserve timestamps, source hashes, and truth boundaries; the primary gallery uses the latest six photos and three videos selected on 2026-08-13.
+[Open the complete physical-system and demo gallery →](docs/gallery.md). Its captions preserve timestamps, source hashes, and truth boundaries; the primary gallery uses the latest four equipment photos and three videos selected on 2026-08-13.
 
 | Mobile assistant, three-quarter view | Dual-arm workstation |
 | --- | --- |
@@ -134,9 +134,6 @@ The release passed the publication audit, repository-local link check, award sin
 | --- | --- |
 | ![Mobile laboratory assistant front](assets/media/photos/embodied-platform-front-full.webp) | ![Mobile laboratory assistant sensor deck](assets/media/photos/embodied-platform-sensor-deck-full.webp) |
 
-| Original project poster (QR retained) | On-site dual-arm integration photo |
-| --- | --- |
-| ![Complete project poster with the original QR code](assets/media/photos/project-overview-poster.webp) | ![Dual-arm integration photo with a team member](assets/media/photos/team-dual-arm-integration-full.webp) |
 
 Media must identify whether a segment is `live`, `shadow`, `replay`, or `sim-only`. A photo or video supports only what happened at that time, with that fixture, and within its stated evidence boundary.
 
