@@ -9,28 +9,16 @@ team:
 regional:
   region: "西南赛区"
   result: "一等奖"
-  status: "certificate_verified"
+  status: "team_confirmed"
   source_url: null
-  evidence_path: "assets/media/certificates/southwest-regional-first-prize-certificate.png"
-  evidence_sha256: "0b759534da24109491eef9fe270546e0f37fccb5f9cf1c7fd061bbd40f140f04"
-  issuer: "中国电子教育学会"
-  certificate_id: "private"
-  issued_at: "2026-08"
-  verified_at: "2026-08-22"
 national:
   stage: "全国总决赛"
-  status: "certificate_verified"
+  status: "team_confirmed"
   result: "二等奖"
   source_url: null
-  evidence_path: "assets/media/certificates/national-final-second-prize-certificate.png"
-  evidence_sha256: "dd6ccf0504f54bef8e23ac0d49eb83ba224aefefcb4d79e577729dd0f18c74b7"
-  issuer: "中国电子教育学会"
-  certificate_id: "private"
-  issued_at: "2026-08"
-  verified_at: "2026-08-22"
   announced_at: null
 publication_rules:
-  regional_text_zh: "西南赛区一等奖（官方获奖证书已公开并校验）"
+  regional_text_zh: "西南赛区一等奖"
   national_pending_text_zh: "奖项待组委会正式公布"
   require_https_source_for_official_verified: true
   forbid_predicted_award: true

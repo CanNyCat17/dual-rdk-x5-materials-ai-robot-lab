@@ -193,14 +193,14 @@ def zh_block(data: dict, boundary_header: str, path_prefix: str = "") -> str:
     elif regional.get("status") == "official_verified":
         regional_boundary = source_link("`official_verified`：官方来源", regional.get("source_url"))
     else:
-        regional_boundary = "`team_confirmed`：队伍确认，官方获奖来源待补"
+        regional_boundary = "`team_confirmed`：队伍确认"
 
     if national.get("status") == PENDING_STATUS:
         national_result = rules["national_pending_text_zh"]
         national_boundary = "待官方公布：不预测、不预填奖项"
     elif national.get("status") == "team_confirmed":
         national_result = national["result"]
-        national_boundary = "`team_confirmed`：队伍确认，组委会官方获奖来源待补"
+        national_boundary = "`team_confirmed`：队伍确认"
     elif national.get("status") == "certificate_verified":
         national_result = national["result"]
         national_boundary = evidence_link(
@@ -233,14 +233,14 @@ def en_block(data: dict, path_prefix: str = "") -> str:
     elif regional.get("status") == "official_verified":
         regional_boundary = source_link("`official_verified`; official source", regional.get("source_url"))
     else:
-        regional_boundary = "`team_confirmed`; official award source pending"
+        regional_boundary = "`team_confirmed`; team confirmed"
 
     if national.get("status") == PENDING_STATUS:
         national_result = "Pending official announcement"
         national_boundary = "No award may be predicted or prefilled"
     elif national.get("status") == "team_confirmed":
         national_result = "Second Prize"
-        national_boundary = "`team_confirmed`; official organizing-committee source pending"
+        national_boundary = "`team_confirmed`; team confirmed"
     elif national.get("status") == "certificate_verified":
         national_result = "Second Prize"
         national_boundary = evidence_link(

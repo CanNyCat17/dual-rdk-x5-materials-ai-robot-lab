@@ -41,24 +41,6 @@
       "frames": 1
     },
     {
-      "path": "assets/media/certificates/national-final-second-prize-certificate.png",
-      "bytes": 2034811,
-      "sha256": "dd6ccf0504f54bef8e23ac0d49eb83ba224aefefcb4d79e577729dd0f18c74b7",
-      "kind": "png",
-      "width": 2483,
-      "height": 3511,
-      "frames": 1
-    },
-    {
-      "path": "assets/media/certificates/southwest-regional-first-prize-certificate.png",
-      "bytes": 2070224,
-      "sha256": "0b759534da24109491eef9fe270546e0f37fccb5f9cf1c7fd061bbd40f140f04",
-      "kind": "png",
-      "width": 2483,
-      "height": 3511,
-      "frames": 1
-    },
-    {
       "path": "assets/media/hero/project-hardware-hero.webp",
       "bytes": 357090,
       "sha256": "036fb47a1f8b7c8fd998ef87345255eb54e3d51e45563b1c945ab40c3db1e93e",
@@ -134,24 +116,6 @@
       "path": "assets/media/photos/embodied-platform-three-quarter-full.webp",
       "bytes": 272512,
       "sha256": "496c246978d33fce93d3fd856b16eade2c37680533a3c27eaccba6303c75b8d5",
-      "kind": "webp",
-      "width": 1500,
-      "height": 2000,
-      "frames": 1
-    },
-    {
-      "path": "assets/media/photos/project-overview-poster.webp",
-      "bytes": 456422,
-      "sha256": "78031c05eb01d8eb75812f94300a114941d20ae9339a38936dff3039caee6cde",
-      "kind": "webp",
-      "width": 2400,
-      "height": 1800,
-      "frames": 1
-    },
-    {
-      "path": "assets/media/photos/team-dual-arm-integration-full.webp",
-      "bytes": 274760,
-      "sha256": "8c7b7e0e891e78cd9e88c41e2c6f3589df10b98cb041af64cdca42b8fdd43eeb",
       "kind": "webp",
       "width": 1500,
       "height": 2000,

@@ -10,7 +10,7 @@
 
 > **2026 全国大学生嵌入式芯片与系统设计竞赛 · 芯片应用赛道 · 地瓜机器人赛题 · 西南赛区一等奖 · 全国总决赛二等奖**
 >
-> 参赛队伍：**荧光具身智研**。西南赛区一等奖、全国总决赛二等奖的官方获奖证书已公开，并以 SHA-256 绑定到奖项唯一事实源。
+> 参赛队伍：**荧光具身智研** · 西南赛区一等奖 · 全国总决赛二等奖
 
 两台 RDK X5 分担材料 AI 与具身感知计算，把材料候选、XRD/PL 分析、移动实验助理、双机械臂、STM32F407 执行层和只读证据门户连成一个可追溯且权限隔离的实验系统。
 
@@ -35,22 +35,16 @@
 
 ## 竞赛与奖项
 
-项目参加 **2026 全国大学生嵌入式芯片与系统设计竞赛 · 芯片应用赛道 · 地瓜机器人赛题**，队伍“荧光具身智研”。奖项唯一权威数据源是 [`docs/competition/award_status.yaml`](docs/competition/award_status.yaml)；两张官方获奖证书均保留完整画面、公开证书编号并通过文件哈希校验。
+项目参加 **2026 全国大学生嵌入式芯片与系统设计竞赛 · 芯片应用赛道 · 地瓜机器人赛题**，队伍“荧光具身智研”。奖项唯一权威数据源是 [`docs/competition/award_status.yaml`](docs/competition/award_status.yaml)。
 
 <!-- AWARD_STATUS:START -->
 | 阶段 | 当前状态 | 事实边界 |
 | --- | --- | --- |
-| 西南赛区 | 一等奖 | [`certificate_verified`：官方获奖证书](assets/media/certificates/southwest-regional-first-prize-certificate.png) |
-| 全国总决赛 | 二等奖 | [`certificate_verified`：官方获奖证书](assets/media/certificates/national-final-second-prize-certificate.png) |
+| 西南赛区 | 一等奖 | `team_confirmed`：队伍确认 |
+| 全国总决赛 | 二等奖 | `team_confirmed`：队伍确认 |
 <!-- AWARD_STATUS:END -->
 
 [竞赛说明与更新规则](docs/competition/AWARDS.md) · [官方与公开来源](docs/competition/OFFICIAL_SOURCES.md)
-
-| 西南赛区一等奖证书 | 全国总决赛二等奖证书 |
-| --- | --- |
-| [![西南赛区一等奖官方获奖证书](assets/media/certificates/southwest-regional-first-prize-certificate.png)](assets/media/certificates/southwest-regional-first-prize-certificate.png) | [![全国总决赛二等奖官方获奖证书](assets/media/certificates/national-final-second-prize-certificate.png)](assets/media/certificates/national-final-second-prize-certificate.png) |
-
-证书由中国电子教育学会颁发；公开件与用户提供原文件逐字节一致，PNG 不含 EXIF、GPS、XMP、ICC 或文本元数据。证书编号、签发月份、文件 SHA-256 与核验日期见[奖项事实源](docs/competition/award_status.yaml)。
 
 ## 项目全景
 
@@ -118,7 +112,7 @@ python -B -m unittest discover -s tests_public -p "test_*.py" -v
 python -B examples/offline_demo/run_demo.py
 ```
 
-本次发布已通过公开边界审计、仓内文档链接检查、奖项单一事实源与证书哈希检查、确定性 SPDX SBOM 检查、无硬件单元测试、离线 demo、工作站前端和具身仪表盘前端构建。`v1.0.3` 最终精确复核范围与命令见 [版本验证记录](docs/releases/v1.0.3/VERIFICATION.md)。
+本次发布已通过公开边界审计、仓内文档链接检查、奖项信息一致性检查、确定性 SPDX SBOM 检查、无硬件单元测试、离线 demo、工作站前端和具身仪表盘前端构建。`v1.0.3` 最终精确复核范围与命令见 [版本验证记录](docs/releases/v1.0.3/VERIFICATION.md)。
 
 > [!CAUTION]
 > 仓库包含可能控制真实底盘、升降、机械臂、推杆、舵机和电磁铁的源码。不要把源码存在理解为运行许可。Tier 4 不提供通用一键命令；任何真机操作前必须阅读 [物理安全规范](docs/safety/PHYSICAL_SAFETY.md)。
@@ -143,7 +137,7 @@ python -B examples/offline_demo/run_demo.py
 
 ## 最新实机图库
 
-[打开完整项目实物与演示画廊 →](docs/gallery.md)。画廊逐项记录时间码、来源哈希和真实性边界；主展示全部使用 2026-08-13 指定的最新 6 张照片与 3 段视频。
+[实机与演示画廊 →](docs/gallery.md) · 硬件照片、视频时间码与验证范围。
 
 | 移动实验助理三分之四视角 | 双机械臂工作站 |
 | --- | --- |
@@ -152,10 +146,6 @@ python -B examples/offline_demo/run_demo.py
 | 移动实验助理正面 | 传感器与本地显示 |
 | --- | --- |
 | ![移动实验助理正面](assets/media/photos/embodied-platform-front-full.webp) | ![移动实验助理传感器平台](assets/media/photos/embodied-platform-sensor-deck-full.webp) |
-
-| 项目原始海报（二维码保留） | 双臂联调现场合影 |
-| --- | --- |
-| ![包含原始二维码的完整项目海报](assets/media/photos/project-overview-poster.webp) | ![包含现场成员的双机械臂联调合影](assets/media/photos/team-dual-arm-integration-full.webp) |
 
 演示媒体必须标明 `live`、`shadow`、`replay` 或 `sim-only`；照片和视频只证明相应时间点、相应工装与相应边界内发生的内容。
 

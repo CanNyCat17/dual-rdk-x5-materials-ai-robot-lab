@@ -52,32 +52,15 @@ class ReleaseMetadataTests(unittest.TestCase):
         self.assertIn("| Southwest Regional Contest | First Prize |", en)
         self.assertIn("| 全国总决赛 | 二等奖 |", zh)
         self.assertIn("| National final | Second Prize |", en)
-        self.assertEqual("certificate_verified", self.status["regional"]["status"])
-        self.assertEqual("certificate_verified", self.status["national"]["status"])
+        self.assertEqual("team_confirmed", self.status["regional"]["status"])
+        self.assertEqual("team_confirmed", self.status["national"]["status"])
         self.assertEqual("二等奖", self.status["national"]["result"])
-        self.assertIn("official award certificate", en)
 
-    def test_award_certificate_files_are_hash_bound_and_public(self) -> None:
+    def test_award_records_exclude_personal_documents(self) -> None:
         for stage in ("regional", "national"):
-            entry = self.status[stage]
-            certificate = REPOSITORY_ROOT / entry["evidence_path"]
-            self.assertTrue(certificate.is_file())
-            self.assertEqual(
-                entry["evidence_sha256"],
-                hashlib.sha256(certificate.read_bytes()).hexdigest(),
-            )
-            self.assertEqual("中国电子教育学会", entry["issuer"])
+            for field in ("certificate_id", "evidence_path", "evidence_sha256"):
+                self.assertNotIn(field, self.status[stage])
 
-        for readme_name in ("README.md", "README_en.md"):
-            text = (REPOSITORY_ROOT / readme_name).read_text(encoding="utf-8")
-            self.assertIn(
-                "assets/media/certificates/southwest-regional-first-prize-certificate.png",
-                text,
-            )
-            self.assertIn(
-                "assets/media/certificates/national-final-second-prize-certificate.png",
-                text,
-            )
 
     def test_readme_titles_use_the_formal_project_name(self) -> None:
         readme_zh = (REPOSITORY_ROOT / "README.md").read_text(encoding="utf-8")
@@ -114,14 +97,12 @@ class ReleaseMetadataTests(unittest.TestCase):
                 self.assertTrue((REPOSITORY_ROOT / relative_path).is_file())
                 self.assertGreater((REPOSITORY_ROOT / relative_path).stat().st_size, 0)
 
-    def test_readmes_show_all_six_latest_public_photos(self) -> None:
+    def test_readmes_show_all_four_equipment_photos(self) -> None:
         photo_paths = (
-            "assets/media/photos/project-overview-poster.webp",
             "assets/media/photos/dual-arm-workcell-full.webp",
             "assets/media/photos/embodied-platform-front-full.webp",
             "assets/media/photos/embodied-platform-sensor-deck-full.webp",
             "assets/media/photos/embodied-platform-three-quarter-full.webp",
-            "assets/media/photos/team-dual-arm-integration-full.webp",
         )
         for readme_name in ("README.md", "README_en.md"):
             text = (REPOSITORY_ROOT / readme_name).read_text(encoding="utf-8")

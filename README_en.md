@@ -12,7 +12,7 @@
 
 > **2026 National College Student Embedded Chip and System Design Competition · Chip Application Division · D-Robotics Topic · Southwest Regional First Prize · National Final Second Prize**
 >
-> Team: **荧光具身智研**. Official award certificates for the Southwest Regional First Prize and National Final Second Prize are public and SHA-256-bound to the award source of truth.
+> Team **荧光具身智研** · Southwest Regional First Prize · National Final Second Prize
 
 Two RDK X5 computers divide materials-AI and embodied-perception workloads, connecting material candidates, XRD/PL analysis, a mobile laboratory assistant, dual arms, an STM32F407 execution layer, and a read-only evidence portal into a traceable, authority-separated experimental system.
 
@@ -37,22 +37,16 @@ Click a poster to play the repository-hosted MP4. The [media gallery](docs/galle
 
 ## Competition status
 
-Team **荧光具身智研** entered the project in the **2026 National College Student Embedded Chip and System Design Competition, Chip Application division, D-Robotics topic**. [`docs/competition/award_status.yaml`](docs/competition/award_status.yaml) is the sole award source of truth. Both official certificates retain their full visual content and are verified against declared file hashes.
+Team **荧光具身智研** entered the project in the **2026 National College Student Embedded Chip and System Design Competition, Chip Application division, D-Robotics topic**. [`docs/competition/award_status.yaml`](docs/competition/award_status.yaml) is the sole award source of truth.
 
 <!-- AWARD_STATUS:START -->
 | Stage | Current status | Evidence boundary |
 | --- | --- | --- |
-| Southwest Regional Contest | First Prize | [`certificate_verified`; official award certificate](assets/media/certificates/southwest-regional-first-prize-certificate.png) |
-| National final | Second Prize | [`certificate_verified`; official award certificate](assets/media/certificates/national-final-second-prize-certificate.png) |
+| Southwest Regional Contest | First Prize | `team_confirmed`; team confirmed |
+| National final | Second Prize | `team_confirmed`; team confirmed |
 <!-- AWARD_STATUS:END -->
 
 [Award policy](docs/competition/AWARDS.md) · [Official and public sources](docs/competition/OFFICIAL_SOURCES.md)
-
-| Southwest Regional First Prize certificate | National Final Second Prize certificate |
-| --- | --- |
-| [![Official Southwest Regional First Prize certificate](assets/media/certificates/southwest-regional-first-prize-certificate.png)](assets/media/certificates/southwest-regional-first-prize-certificate.png) | [![Official National Final Second Prize certificate](assets/media/certificates/national-final-second-prize-certificate.png)](assets/media/certificates/national-final-second-prize-certificate.png) |
-
-The certificates were issued by the China Electronics Education Society. The public files are byte-identical to the supplied PNGs and contain no EXIF, GPS, XMP, ICC, or text metadata. Certificate IDs, issue month, SHA-256 digests, and verification date are recorded in the [award source of truth](docs/competition/award_status.yaml).
 
 ## System overview
 
@@ -116,7 +110,7 @@ python -B -m unittest discover -s tests_public -p "test_*.py" -v
 python -B examples/offline_demo/run_demo.py
 ```
 
-The release passed the publication audit, repository-local link check, award single-source and certificate-hash checks, deterministic SPDX SBOM check, hardware-free tests, offline demo, workstation-frontend build, and embodied-dashboard frontend build. See the [`v1.0.3` verification record](docs/releases/v1.0.3/VERIFICATION.md) for the final exact scope and commands.
+The release passed the publication audit, repository-local link check, award consistency checks, deterministic SPDX SBOM check, hardware-free tests, offline demo, workstation-frontend build, and embodied-dashboard frontend build. See the [`v1.0.3` verification record](docs/releases/v1.0.3/VERIFICATION.md) for the final exact scope and commands.
 
 > [!CAUTION]
 > This repository contains source code capable of interacting with real mobile, lift, arm, pushrod, servo, and electromagnetic hardware. Source availability is not permission to run it. Tier 4 has no generic one-click command; read the [physical safety policy](docs/safety/PHYSICAL_SAFETY.md) first.
@@ -136,7 +130,7 @@ The release passed the publication audit, repository-local link check, award sin
 
 ## Latest physical-system gallery
 
-[Open the complete physical-system and demo gallery →](docs/gallery.md). Its captions preserve timestamps, source hashes, and truth boundaries; the primary gallery uses the latest six photos and three videos selected on 2026-08-13.
+[Hardware photos, demo timestamps and verification scope →](docs/gallery.md)
 
 | Mobile assistant, three-quarter view | Dual-arm workstation |
 | --- | --- |
@@ -145,10 +139,6 @@ The release passed the publication audit, repository-local link check, award sin
 | Mobile assistant, front | Sensor deck and local display |
 | --- | --- |
 | ![Mobile laboratory assistant front](assets/media/photos/embodied-platform-front-full.webp) | ![Mobile laboratory assistant sensor deck](assets/media/photos/embodied-platform-sensor-deck-full.webp) |
-
-| Original project poster (QR retained) | On-site dual-arm integration photo |
-| --- | --- |
-| ![Complete project poster with the original QR code](assets/media/photos/project-overview-poster.webp) | ![Dual-arm integration photo with a team member](assets/media/photos/team-dual-arm-integration-full.webp) |
 
 Media must identify whether a segment is `live`, `shadow`, `replay`, or `sim-only`. A photo or video supports only what happened at that time, with that fixture, and within its stated evidence boundary.
 

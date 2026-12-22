@@ -1,6 +1,6 @@
 # 项目实物、团队与真机演示
 
-本页使用用户在 2026-08-13 明确指定公开的最新 6 张 JPG 与 3 段 MP4。公开文件均由原件重新编码，移除了 EXIF、GPS、拍摄设备、创建时间和音轨等技术元数据；画面内容未打码、未生成、未补绘。该请求记录的是本次发布的内容选择，**不构成对肖像权、商标、场地或二维码目标的法律授权断言**。逐文件 SHA-256 与转换记录见 [`MEDIA_PROVENANCE.yml`](../assets/media/MEDIA_PROVENANCE.yml)。
+本页展示设备实拍和三段实机演示。逐文件校验值与处理记录见 [媒体清单](../assets/media/MEDIA_PROVENANCE.yml)。
 
 > [!IMPORTANT]
 > 这些媒体记录特定工装、固定任务和一次真机演示。人工准备、安全员入镜、屏幕读数与物理动作均按原画面保留；不能据此推导完全自主、无人值守、学习策略泛化或跨数据集性能。
@@ -14,14 +14,6 @@
 | [![移动实验助理整机](../assets/media/photos/competition-mobile-platform.jpg)](../assets/media/photos/competition-mobile-platform.jpg) | [![平板工作流与感知硬件](../assets/media/photos/competition-dashboard-and-sensors.jpg)](../assets/media/photos/competition-dashboard-and-sensors.jpg) | [![双机械臂固定工位](../assets/media/photos/competition-dual-arm-workcell.jpg)](../assets/media/photos/competition-dual-arm-workcell.jpg) |
 
 [播放双机械臂完整实机演示](../assets/media/videos/dual-arm-complete-hardware-demo.mp4)
-
-## 获奖证书
-
-| 西南赛区一等奖 | 全国总决赛二等奖 |
-| --- | --- |
-| [![西南赛区一等奖官方获奖证书](../assets/media/certificates/southwest-regional-first-prize-certificate.png)](../assets/media/certificates/southwest-regional-first-prize-certificate.png) | [![全国总决赛二等奖官方获奖证书](../assets/media/certificates/national-final-second-prize-certificate.png)](../assets/media/certificates/national-final-second-prize-certificate.png) |
-
-两张证书由中国电子教育学会颁发，完整项目名称为“基于双 RDK X5 异构协同的材料合成 AI 预测与多机具身实验助理机器人”。公开文件与收到的 PNG 逐字节一致；证书编号和 SHA-256 见 [`award_status.yaml`](competition/award_status.yaml)，元数据检查与来源映射见 [`MEDIA_PROVENANCE.yml`](../assets/media/MEDIA_PROVENANCE.yml)。
 
 ## 一图看懂项目
 
@@ -71,19 +63,15 @@
 | `01:58–02:20` | `01:48–02:10` | 一臂回撤、另一臂继续工位动作 | 不把串行动作写成持续并发吞吐 |
 | `02:20–02:45` | `02:10–02:35` | 末端继续工位动作并收尾 | 视频证明实体硬件执行，不替代安全/验收回执 |
 
-## 最新 6 张原始画面衍生图
-
-| 项目总览海报（二维码按用户要求原样公开） | 双机械臂完整工位 |
-| --- | --- |
-| ![项目总览海报](../assets/media/photos/project-overview-poster.webp) | ![双机械臂工位](../assets/media/photos/dual-arm-workcell-full.webp) |
+## 实机细节
 
 | 移动平台正面 | 传感器与本地显示 |
 | --- | --- |
 | ![移动具身平台正面](../assets/media/photos/embodied-platform-front-full.webp) | ![移动平台传感器层](../assets/media/photos/embodied-platform-sensor-deck-full.webp) |
 
-| 移动平台三分之四视角 | 队员进行双臂集成调试（人物按用户要求原样公开） |
+| 移动平台侧面 | 双机械臂工位 |
 | --- | --- |
-| ![移动平台三分之四视角](../assets/media/photos/embodied-platform-three-quarter-full.webp) | ![队员进行双臂集成调试](../assets/media/photos/team-dual-arm-integration-full.webp) |
+| ![移动平台](../assets/media/photos/embodied-platform-three-quarter-full.webp) | ![双臂工位](../assets/media/photos/dual-arm-workcell-full.webp) |
 
 照片仅执行缩放、色彩空间归一化和 WebP 重新编码，画面范围完整保留。源手机 EXIF/GPS/设备信息不随派生文件分发。
 
